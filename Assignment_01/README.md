@@ -1,4 +1,4 @@
-# Producer–Consumer with Thread Synchronization - Assignment 1
+# Producer-Consumer with Thread Synchronization - Assignment 1
 
 This project implements the Producer–Consumer pattern using Python threads. The goal was to show proper thread synchronization, correct blocking behavior, and safe communication between two threads sharing a fixed-size buffer.
 
